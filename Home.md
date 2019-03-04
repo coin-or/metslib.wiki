@@ -1,5 +1,8 @@
-```
-      <br/>
+![](http://www.coin-or.org/metslib/metslib-h.png)
+
+# Welcome to the METSlib tabu search framework home page
+
+ <br/>
         <table cellspacing="0" cellpadding="8" border="0" align="right" bgcolor="#dddddd">
           <tr><td>
           Browse documentation <a href="http://www.coin-or.org/metslib/docs/stable/0.5/html/">online</a>
@@ -21,19 +24,9 @@
           <li>Fixed lots of bugs. 
           </ul>
           </td></tr>
-
         </table>
-      </form>
-```
 
-![](http://www.coin-or.org/metslib/metslib-h.png)
-
-
-# Welcome to the METSlib tabu search framework home page
-
-_Note that these project webpages are based on Wiki, which allows web users to modify the content to correct typos, add information, or share their experience and tips with other users.  You are welcome to contribute to these project webpages.  To edit these pages or submit a ticket you must first [register and login](http://www.coin-or.org/usingTrac.html)._
-
-= Introduction = 
+# Introduction
 
 METSlib is a metaheuristic modeling framework and optimization toolkit in modern C++ released as !Free/Libre/Open Source Software.
 
@@ -95,6 +88,4 @@ Version 0.5.3 is a public release of METSlib on COIN-OR.
  * [Release repository](http://www.coin-or.org/download/source/metslib/) of older, buggy and possibly useless versions of the library.
  * [Migration Guide from 0.4.x to 0.5.x](./MigrationGuide)
 
--  Mirko Maischberger <[mailto:mirko.maischberger`@`gmail.com]> ([register](https://projects.coin-or.org/metslib/register) and login to view)
-
-
+--  Mirko Maischberger
