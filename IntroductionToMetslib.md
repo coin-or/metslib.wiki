@@ -17,7 +17,7 @@ Before using the provided algorithms the developer needs to implement his own pr
 
 ### feasible_solution
 
-The first mandatory class to derive from is [mets::feasible_solution](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html). There are two mandatory methods: one for cost evaluation (that will be minimized by the algorithm) and another to copy one solution into another.
+The first mandatory class to derive from is [mets::feasible_solution](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html). There are two mandatory methods: one for cost evaluation (that will be minimized by the algorithm) and another to copy one solution into another.
  
 ```
 class feasible_solution
@@ -34,7 +34,7 @@ There will usually be some other custom methods to generate a starting point (ra
 
 ### move
 
-One other needed interface is [mets::move](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html) or its mets::mana_move subclass.
+One other needed interface is [mets::move](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html) or its mets::mana_move subclass.
 
 The methods that must overridden from mets::move are just apply and unapply. "apply" should change the solution to be one of its neighbors while "unapply" should undo the last move (unless using mets::complex_move it's not required to undo more than one move). E.g.  a swap_move may swaps two variables in apply and swaps the same two in unapply, a set_move may sets a variable to some value when applied and restores the previous value when unapplied.
 
@@ -67,7 +67,7 @@ The clone method should return a newly created copy of self, operator== should c
 
 ### move_manager
 
-Choosing the move types (the usual set, clear, swap, or other types) the developer implicitly gives a definition of neighborhood for his problem. To allow the exploration of the neighborhood by METSlib algorithms the developer needs  to implement his own [mets::move_manager](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html). With the move_manager the developer can choose (once for all, or at each iteration) which moves of the neighborhood should be explored by the algorithms.
+Choosing the move types (the usual set, clear, swap, or other types) the developer implicitly gives a definition of neighborhood for his problem. To allow the exploration of the neighborhood by METSlib algorithms the developer needs  to implement his own [mets::move_manager](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html). With the move_manager the developer can choose (once for all, or at each iteration) which moves of the neighborhood should be explored by the algorithms.
 
 ```
 class move_manager {
@@ -93,22 +93,22 @@ To build the algorithm (lets say Tabu Search) the developer needs to choose, and
 
 The developer will need a termination criteria to tell the algorithm when to stop.
 
-The provided criteria are: [mets::iteration_termination_criteria](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html), [mets::noimprove_termination_criteria](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html), and [mets::threshold_termination_criteria](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html), or a composition of them. If they are not sufficient, its possible to implement other criteria deriving from mets::termination_criteria_chain.
+The provided criteria are: [mets::iteration_termination_criteria](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html), [mets::noimprove_termination_criteria](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html), and [mets::threshold_termination_criteria](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html), or a composition of them. If they are not sufficient, its possible to implement other criteria deriving from mets::termination_criteria_chain.
 
 === tabu_list_chain === 
 
-The only provided tabu list is, at the moment, the [mets::simple_tabu_list](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html), a memory of the recently made moves. This list requires that all the moves are derived from mets::mana_move. The only needed parameter is the tenure of the list. The tenure can be changed using the tenure(int) method.
+The only provided tabu list is, at the moment, the [mets::simple_tabu_list](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html), a memory of the recently made moves. This list requires that all the moves are derived from mets::mana_move. The only needed parameter is the tenure of the list. The tenure can be changed using the tenure(int) method.
 
 
 ### aspiration_criteria_chain
 
-The toolkit provides the standard [mets::best_ever_aspiration_criteria](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html) that is usually enough.
+The toolkit provides the standard [mets::best_ever_aspiration_criteria](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html) that is usually enough.
 
 
 
 ### the algorithm
 
-Once all the pieces are in place the [mets::tabu_search](http://www.coin-or.org/metslib/docs/stable/0.4/html/index.html) algorithm can be instantiated and started. If multi staged search is needed (a multistart or an iterated local search) it can be coded easily by the developer. When implementing a multi staged search keep in mind that tabu lists can be reused, but termination criteria must be destroyed and created again.
+Once all the pieces are in place the [mets::tabu_search](https://coin-or.github.io/metslib/docs/stable/0.4/html/index.html) algorithm can be instantiated and started. If multi staged search is needed (a multistart or an iterated local search) it can be coded easily by the developer. When implementing a multi staged search keep in mind that tabu lists can be reused, but termination criteria must be destroyed and created again.
 
 == METSlib class diagram == 
 

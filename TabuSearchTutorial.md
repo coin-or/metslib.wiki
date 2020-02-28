@@ -15,7 +15,7 @@ To compile the N-Queens example you need to first checkout and install METSlib 0
 
 You can get it using subversion:
 ```
-$ svn co https://projects.coin-or.org/svn/metslib/stable/0.4 metslib-0.4
+$ svn co --branch=stable/0.4 https://github.com/coin-or/metslib.git metslib-0.4
 ```
 
 Then you must compile and install the METSlib core:

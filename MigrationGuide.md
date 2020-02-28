@@ -14,6 +14,6 @@
 
  * Take a look at the documentation of the constructor of TS/SA/LS algorithms. The algorithms are now template of the neighborhood type (this allows for custom move iterators and more sophisticated exploration scheme) and the best_solution instance has been replaced by a best_solution_recorder class (the default recorder records the best solution found, but it is easy to implement a recorder that also considers other details: e.g. feasibility).
 
- * Feel free to update this page with more details (you need to [register](https://projects.coin-or.org/metslib/register) first) or to ask your questions on the [Mailing List](http://list.coin-or.org/mailman/listinfo/metslib).
+ * Feel free to update this page with more details or to ask your questions on the [Mailing List](http://list.coin-or.org/mailman/listinfo/metslib).
 
 

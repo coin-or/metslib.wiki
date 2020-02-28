@@ -1,17 +1,17 @@
-![](http://www.coin-or.org/metslib/metslib-h.png)
+![](https://coin-or.github.io/metslib/metslib-h.png)
 
 # Welcome to the METSlib tabu search framework home page
 
  <br/>
         <table cellspacing="0" cellpadding="8" border="0" align="right" bgcolor="#dddddd">
           <tr><td>
-          Browse documentation <a href="http://www.coin-or.org/metslib/docs/stable/0.5/html/">online</a>
+          Browse documentation <a href="https://coin-or.github.io/metslib/docs/stable/0.5/html/">online</a>
           </td></tr>
           <tr><td>
             Quick download:<br/>
             <a href="http://www.coin-or.org/download/source/metslib/metslib-0.5.3.tgz">0.5.3 release</a><br/>
             <a href="http://www.coin-or.org/download/source/metslib/Examples-0.5.3.tgz">0.5.3 examples</a><br/>
-            <a href="http://www.coin-or.org/metslib/docs/stable/0.5/metslib-tr.pdf">0.5.3 PDF/TR</a>
+            <a href="https://coin-or.github.io/metslib/docs/stable/0.5/metslib-tr.pdf">0.5.3 PDF/TR</a>
           </td></tr>
           <tr><td>
           Don't forget to join and contribute<br/> your questions on the <a href="http://list.coin-or.org/mailman/listinfo/metslib">MAILING LIST</a>
@@ -19,7 +19,7 @@
           <tr><td>
           NEWS: METSlib 0.5.3 (2011-05-05):
           <ul>
-          <li>New <a href="http://www.coin-or.org/metslib/docs/stable/0.5/metslib-tr.pdf">PDF</a> document describes the library. (updated 2011-06-29)
+          <li>New <a href="https://coin-or.github.io/metslib/docs/stable/0.5/metslib-tr.pdf">PDF</a> document describes the library. (updated 2011-06-29)
           <li>Converted to header only format (the library contains only .h files).
           <li>Fixed lots of bugs. 
           </ul>
@@ -57,7 +57,7 @@ If you opt for Simulated Annealing you can use one of the provided cooling sched
 
 This OO library was inspired by the [OTS](http://www.coin-or.org/Ots) library released by the Coin-OR project. It was started by me in 2006 during the period of my master thesis with invaluable support from people of the [Global Optimization Laboratory](http://gol.dsi.unifi.it/), and refined in the following years.
 
-METSlib is [Open Source](http://www.opensource.org/) and is covered by the [GNU GPL v3](http://www.gnu.org/licenses/gpl.txt) license or, at you option, by the [EPL-1.0](https://opensource.org/licenses/EPL-1.0). Other licenses can be considered by the author if needed. Feel free to join the [mailing list](http://list.coin-or.org/mailman/listinfo/metslib), add tickets (you need to [register](https://projects.coin-or.org/metslib/register) first), send hints, and contribution.
+METSlib is [Open Source](http://www.opensource.org/) and is covered by the [GNU GPL v3](http://www.gnu.org/licenses/gpl.txt) license or, at you option, by the [EPL-1.0](https://opensource.org/licenses/EPL-1.0). Other licenses can be considered by the author if needed. Feel free to join the [mailing list](http://list.coin-or.org/mailman/listinfo/metslib), create issues, send hints, and contribution.
 
 
 # Users
@@ -76,9 +76,9 @@ METSlib is [Open Source](http://www.opensource.org/) and is covered by the [GNU 
 Version 0.5.3 is a public release of METSlib on COIN-OR. 
  * [download METSlib sources](http://www.coin-or.org/download/source/metslib/metslib-0.5.3.tgz)
  * [download Examples](http://www.coin-or.org/download/source/metslib/Examples-0.5.3.tgz)
- * [New (alpha) document describing METSlib usage](http://www.coin-or.org/metslib/docs/stable/0.5/metslib-tr.pdf) (please send me your comments on this document)
+ * [New (alpha) document describing METSlib usage](https://coin-or.github.io/metslib/docs/stable/0.5/metslib-tr.pdf) (please send me your comments on this document)
  * [download documentation (doxygen)](http://www.coin-or.org/download/source/metslib/metslib-doxydoc-0.5.3.tgz)
- * [Read API documentation online](http://www.coin-or.org/metslib/docs/stable/0.5/html)
+ * [Read API documentation online](https://coin-or.github.io/metslib/docs/stable/0.5/html)
 
  * Please join the [mailing list](http://list.coin-or.org/mailman/listinfo/metslib) for support requests and bug reporting.
 

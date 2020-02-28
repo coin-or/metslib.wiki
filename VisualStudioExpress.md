@@ -1,5 +1,5 @@
 
- Be sure to checkuot both http://projects.coin-or.org/svn/metslib/stable and http://projects.coin-or.org/svn/metslib/Examples in the same folder.
+Be sure to checkout both https://github.com/coin-or/metslib and http://projects.coin-or.org/svn/metslib/Examples in the same folder.
 
 Now you should be able to load the provided Visual C++ Express solution file (stable/0.4/metslib.sln) and compile and run the sample programs.
 
