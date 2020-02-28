@@ -5,7 +5,7 @@ You'll need some packages installed subversion, aconf, libtool, automake-1.10, g
 
 ```
 git clone --branch=stable/0.4 https://github.com/coin-or/metslib.git metslib-0.4
-svn co https://projects.coin-or.org/svn/metslib/Examples/stable/0.4/ metslib-samples-0.4
+git clone --branch=0.4 https://github.com/coin-or/metslib-examples.git metslib-samples-0.4
 ```
 
 The sequence to generate the configure script for the library is:
